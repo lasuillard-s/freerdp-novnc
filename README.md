@@ -7,14 +7,14 @@ Docker image for FreeRDP client through noVNC.
 
 ![Demo](docs/demo.png)
 
-## ✨ Features
+## Features
 
 > [!NOTE]
 > It is recommended to use existing RDP clients for more advanced scenarios. This image is intended for simple use cases.
 
 - **Web-based UI**: Access to a remote server through FreeRDP over the web UI (noVNC)
 
-## 🚀 How to use
+## How to use
 
 You can try this image with Docker Compose by simply checking it out and running `docker compose up --build`. For more details, please check `docker-compose.yaml` file.
 
@@ -33,7 +33,7 @@ $ docker run --rm \
 
 Then open a browser and go to http://localhost:8080 to access noVNC.
 
-### ⚙️ Environment variables
+### Environment variables
 
 | Key | Description |
 | --- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -45,10 +45,10 @@ Then open a browser and go to http://localhost:8080 to access noVNC.
 | `RDP_PASSWORD` | Remote RDP password. **Required**. |
 | `RDP_ARGUMENTS` | Arguments to pass to FreeRDP CLI (`xfreerdp3`). Defaults to `/cert:ignore /dynamic-resolution`. |
 
-## 💖 Contributing
+## Contributing
 
 Please refer to [CONTRIBUTING.md](./CONTRIBUTING.md) for more information on how to contribute to this project.
 
-## 📜 License
+## License
 
 This project is licensed under the MIT License.
